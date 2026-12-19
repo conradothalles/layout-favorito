@@ -2,7 +2,9 @@
 
 Loja fictícia em React que evoluiu da página de produto da Camiseta Duna. O catálogo reúne cinco variações de duas peças em tons naturais.
 
-![Catálogo da coleção Terra](docs/colecao.webp)
+[**Visitar a loja na Vercel ↗**](https://ordanoc-colecao-terra.vercel.app/)
+
+[![Catálogo da coleção Terra](docs/colecao.webp)](https://ordanoc-colecao-terra.vercel.app/)
 
 ## Experimente
 
