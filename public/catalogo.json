@@ -1,0 +1,47 @@
+[
+  {
+    "id": "duna",
+    "modelo": "Duna",
+    "tipo": "Camiseta",
+    "cor": "Terracota",
+    "tom": "#ad5435",
+    "preco": 8990,
+    "foto": "duna.jpg"
+  },
+  {
+    "id": "linho",
+    "modelo": "Brisa",
+    "tipo": "Camisa",
+    "cor": "Natural",
+    "tom": "#f1e3cd",
+    "preco": 16990,
+    "foto": "linho.webp"
+  },
+  {
+    "id": "oliva",
+    "modelo": "Duna",
+    "tipo": "Camiseta",
+    "cor": "Oliva",
+    "tom": "#68623b",
+    "preco": 8990,
+    "foto": "oliva.webp"
+  },
+  {
+    "id": "cafe",
+    "modelo": "Brisa",
+    "tipo": "Camisa",
+    "cor": "Café",
+    "tom": "#492c21",
+    "preco": 16990,
+    "foto": "cafe.webp"
+  },
+  {
+    "id": "cru",
+    "modelo": "Duna",
+    "tipo": "Camiseta",
+    "cor": "Cru",
+    "tom": "#eed7b0",
+    "preco": 8990,
+    "foto": "cru.webp"
+  }
+]

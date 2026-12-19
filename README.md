@@ -1,34 +1,35 @@
-# Camiseta Duna | Página de produto em React
+# Ordanoc · Coleção Terra
 
-Uma vitrine interativa para explorar uma camiseta antes de adicioná-la aos favoritos. A galeria usa três enquadramentos da mesma foto para mostrar a peça inteira, a gola e a textura da malha.
+Loja fictícia em React que evoluiu da página de produto da Camiseta Duna. O catálogo reúne cinco variações de duas peças em tons naturais.
 
-**React · JavaScript · CSS · Vite**
+![Catálogo da coleção Terra](docs/colecao.webp)
 
 ## Experimente
 
-1. Selecione **Gola** ou **Malha** e clique em **Ampliar**.
-2. Feche a imagem com a tecla Esc e alterne entre os temas claro e escuro.
-3. Adicione a peça aos favoritos e observe a mudança no botão. A seleção vale até recarregar a página.
-
-## Decisões de implementação
-
-Em [GaleriaProduto](src/pages/Home/Index.jsx), `useState` mantém a vista selecionada e `useRef` permite abrir o diálogo nativo do navegador. Cada vista tem um texto alternativo próprio. O atributo `aria-pressed` identifica a miniatura ativa.
-
-A [folha de estilos](src/pages/Home/style.css) controla os enquadramentos da imagem a partir do atributo `data-vista`.
+1. Busque por `cafe` para encontrar a camisa Café ou filtre a coleção por categoria.
+2. Salve uma peça pelo coração. Abra o produto para explorar a gola e o tecido com zoom.
+3. Escolha a cor e o tamanho. Adicione duas variações à sacola e altere as quantidades.
+4. Recarregue a página para conferir os favoritos, a sacola e o tema.
+5. Finalize a simulação com dados fictícios. O formulário não envia nem armazena seus dados. Não há pagamento, envio ou reserva de estoque.
 
 ## Como executar
 
-Com Node.js 22.12 ou superior da série 22 e npm instalados, execute no terminal
+Use Node.js 22.22.2+ da série 22 ou Node.js 24.15+ da série 24 e npm. Na raiz do projeto, execute
 
 ```bash
-git clone https://github.com/conradothalles/layout-favorito.git
-cd layout-favorito
 npm ci
 npm run dev
 ```
 
-Abra o endereço indicado pelo Vite. Use `npm run lint` para verificar o código e `npm run build` para gerar a versão de produção em `dist/`.
+Abra a URL indicada pelo Vite. Use `npm test` para rodar Vitest e Testing Library, `npm run lint` para analisar o código e `npm run build` seguido de `npm run preview` para conferir a versão de produção.
 
----
+## Como funciona
 
-[Thalles](https://github.com/conradothalles) · [LinkedIn](https://www.linkedin.com/in/thallesconradopaesleme/)
+- [Loja](src/Loja.jsx) usa React Router com rotas por hash. A busca e a categoria ficam na URL. O catálogo vem de [um JSON local](public/catalogo.json) carregado com Fetch.
+- [Sacola](src/sacola.js) combina Context e useReducer. Cada linha é identificada pela variação de cor e pelo tamanho. Os preços são calculados em centavos. O localStorage mantém os dados apenas no navegador.
+- [Galeria](src/pages/Home/Index.jsx) usa enquadramentos da foto com CSS, estado React e um diálogo nativo para ampliação.
+- [Testes](src/Loja.test.jsx) cobrem a busca sem acentos, favoritos e regras de atualização da sacola.
+
+A foto original da Camiseta Duna foi mantida. A campanha e as demais variações usam imagens geradas por IA.
+
+[Thalles Conrado](https://github.com/conradothalles) · [LinkedIn](https://www.linkedin.com/in/thallesconradopaesleme/)
