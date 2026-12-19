@@ -25,6 +25,12 @@ npm run dev
 
 Abra a URL indicada pelo Vite. Use `npm test` para rodar Vitest e Testing Library, `npm run lint` para analisar o código e `npm run build` seguido de `npm run preview` para conferir a versão de produção.
 
+## Publicação automática
+
+O projeto `ordanoc-colecao-terra` na Vercel acompanha este repositório no GitHub. Para testar uma mudança, envie uma branch de trabalho e confira a prévia da Vercel antes de integrar a alteração à `main`.
+
+Quando a mudança chega à `main`, a Vercel inicia uma compilação de produção com Vite. Se a publicação for concluída com sucesso, a [loja](https://ordanoc-colecao-terra.vercel.app/) passa a exibir a nova versão no mesmo endereço.
+
 ## Como funciona
 
 - [Loja](src/Loja.jsx) usa React Router com rotas por hash. A busca e a categoria ficam na URL. O catálogo vem de [um JSON local](public/catalogo.json) carregado com Fetch.
