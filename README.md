@@ -1,16 +1,34 @@
-# React + Vite
+# Camiseta Duna | Página de produto em React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma vitrine interativa para explorar uma camiseta antes de adicioná-la aos favoritos. A galeria usa três enquadramentos da mesma foto para mostrar a peça inteira, a gola e a textura da malha.
 
-Currently, two official plugins are available:
+**React · JavaScript · CSS · Vite**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Experimente
 
-## React Compiler
+1. Selecione **Gola** ou **Malha** e clique em **Ampliar**.
+2. Feche a imagem com a tecla Esc e alterne entre os temas claro e escuro.
+3. Adicione a peça aos favoritos e observe a mudança no botão. A seleção vale até recarregar a página.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Decisões de implementação
 
-## Expanding the ESLint configuration
+Em [GaleriaProduto](src/pages/Home/Index.jsx), `useState` mantém a vista selecionada e `useRef` permite abrir o diálogo nativo do navegador. Cada vista tem um texto alternativo próprio. O atributo `aria-pressed` identifica a miniatura ativa.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+A [folha de estilos](src/pages/Home/style.css) controla os enquadramentos da imagem a partir do atributo `data-vista`.
+
+## Como executar
+
+Com Node.js 22.12 ou superior da série 22 e npm instalados, execute no terminal
+
+```bash
+git clone https://github.com/conradothalles/layout-favorito.git
+cd layout-favorito
+npm ci
+npm run dev
+```
+
+Abra o endereço indicado pelo Vite. Use `npm run lint` para verificar o código e `npm run build` para gerar a versão de produção em `dist/`.
+
+---
+
+[Thalles](https://github.com/conradothalles) · [LinkedIn](https://www.linkedin.com/in/thallesconradopaesleme/)
